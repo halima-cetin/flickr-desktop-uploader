@@ -62,3 +62,4 @@ Set the default privacy level to private on day one, before your first upload. I
 Flickr is a trademark of SmugMug, Inc. Flickr Desktop Uploader is an independent application and is not affiliated with or endorsed by SmugMug or Flickr. Behavior may vary depending on your account type and connection.
 
 <!-- m:57cafb1ddf -->
+
